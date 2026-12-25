@@ -1,13 +1,13 @@
 from sqlalchemy import create_engine, text
 from sqlalchemy.pool import StaticPool
 from sqlalchemy.orm import sessionmaker
-from ..database import Base
-from ..main import app
-from ..routers.todos import get_db, get_current_user
+from app.database import Base
+from app.main import app
+from app.routers.todos import get_db, get_current_user
 from fastapi.testclient import TestClient
 from fastapi import status
 import pytest
-from ..models import Todos
+from app.models import Todos
 
 SQLALCHEMY_DATABASE_URL = "sqlite:///./test.db"
 

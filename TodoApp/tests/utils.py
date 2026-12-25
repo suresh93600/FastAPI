@@ -3,12 +3,12 @@
 from sqlalchemy import create_engine, text
 from sqlalchemy.pool import StaticPool
 from sqlalchemy.orm import sessionmaker
-from ..database import Base
-from ..main import app
+from app.database import Base
+from app.main import app
 from fastapi.testclient import TestClient
 import pytest
-from ..models import Todos,Users 
-from ..routers.auth import bcrypt_context
+from app.models import Todos, Users
+from app.routers.auth import bcrypt_context
 
 SQLALCHEMY_DATABASE_URL = "sqlite:///./test.db"
 

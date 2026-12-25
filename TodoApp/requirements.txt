@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+pydantic
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+jinja2
+alembic
+python-dotenv
+pytest
+pytest-asyncio
+httpx

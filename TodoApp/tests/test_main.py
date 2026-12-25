@@ -2,9 +2,9 @@ from fastapi.testclient import TestClient
 from fastapi import status
 from sqlalchemy import create_engine, text
 from sqlalchemy.orm import sessionmaker
-from ..database import Base
-from ..main import app
-from ..routers.todos import get_db
+from app.database import Base
+from app.main import app
+from app.routers.todos import get_db
 
 SQLALCHEMY_DATABASE_URL = "mysql+pymysql://root:manoj@127.0.0.1:3306/TodoApplicationsDatabase"
 
